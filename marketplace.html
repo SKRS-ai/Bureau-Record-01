@@ -99,6 +99,36 @@
         footer { background: #111; color: #fff; padding: 80px 8% 40px; }
         .footer-bottom { border-top: 1px solid #222; padding-top: 30px; margin-top: 50px; font-size: 0.7rem; color: #555; text-align: center; }
     </style>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<!-- AIIPVB-MOBILE-V1 -->
+<style>
+.aiipvb-burger{display:none}
+.aiipvb-mnav{display:none}
+.aiipvb-pay-soon{font:inherit;opacity:.85;cursor:not-allowed}
+.aiipvb-pay-note{display:block;margin:16px auto 0;max-width:640px;text-align:center;font-family:'Montserrat',sans-serif;font-size:.7rem;font-weight:600;letter-spacing:1.5px;line-height:1.8;text-transform:uppercase;color:#b8860b}
+.aiipvb-pay-note a{color:inherit;text-decoration:underline}
+@media (max-width:900px){
+ body{overflow-x:hidden;overflow-x:clip}
+ img,svg,video,iframe{max-width:100%;height:auto}
+ table{display:block;max-width:100%;overflow-x:auto}
+ h1{font-size:clamp(1.65rem,7.2vw,2.5rem)!important;line-height:1.16!important;overflow-wrap:break-word}
+ h2{font-size:clamp(1.35rem,5.6vw,1.9rem)!important;line-height:1.22!important;overflow-wrap:break-word}
+ .telemetry-strip,.secure-header{flex-wrap:wrap;gap:6px 14px}
+ .tier-grid,.pricing-grid,.footer-grid{grid-template-columns:repeat(2,1fr)!important}
+ .content-grid,.form-grid,.status-grid,.asset-grid,.specs-grid,.spec-grid,.reason-grid,.pillar-grid,.grid-2{grid-template-columns:1fr!important}
+ div[style*="grid-template-columns"]{grid-template-columns:repeat(2,1fr)!important}
+ .aiipvb-desktopnav{display:none!important}
+ .aiipvb-burger{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;flex:0 0 auto;background:#001f3f;color:#fff;border:1px solid #b8860b;width:46px;height:42px;font-size:1.3rem;line-height:1;cursor:pointer;z-index:10002}
+ .aiipvb-mnav{display:none;flex-direction:column;background:#fff;border-bottom:4px solid #001f3f;box-shadow:0 18px 30px rgba(0,0,0,.18);position:relative;z-index:10001}
+ .aiipvb-mnav.open{display:flex}
+ .aiipvb-mnav a{display:block;padding:15px 22px;color:#1a1a1b;text-decoration:none;font-family:'Montserrat',sans-serif;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;border-top:1px solid #eee}
+ .aiipvb-mnav a:first-child{border-top:none}
+}
+@media (max-width:600px){
+ .tier-grid,.pricing-grid,.footer-grid{grid-template-columns:1fr!important}
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+</style>
 </head>
 <body>
 
@@ -128,7 +158,7 @@
                 <span class="price">$29<small>/setup</small></span>
                 <span class="capacity">Identity Anchor</span>
                 <p>The foundational link between biological self and digital signature.</p>
-                <a href="#" class="btn-execute">Initialize</a>
+                <button type="button" class="btn-execute aiipvb-pay-soon" aria-disabled="true">Initialize</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
 
             <div class="product-card">
@@ -137,7 +167,7 @@
                 <span class="price">$49<small>/mo</small></span>
                 <span class="capacity">50 Assets</span>
                 <p>Standard ledger enrollment for independent creators.</p>
-                <a href="#" class="btn-execute">Enroll</a>
+                <button type="button" class="btn-execute aiipvb-pay-soon" aria-disabled="true">Enroll</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
 
             <div class="product-card">
@@ -146,7 +176,7 @@
                 <span class="price">$129<small>/mo</small></span>
                 <span class="capacity">250 Assets</span>
                 <p>Forensic tracking and priority ledger placement.</p>
-                <a href="#" class="btn-execute gold-btn">Claim</a>
+                <button type="button" class="btn-execute gold-btn aiipvb-pay-soon" aria-disabled="true">Claim</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
 
             <div class="product-card">
@@ -155,7 +185,7 @@
                 <span class="price">$499<small>/mo</small></span>
                 <span class="capacity">Unlimited Assets</span>
                 <p>Agency-grade infrastructure for bulk creative management.</p>
-                <a href="#" class="btn-execute">Request Access</a>
+                <button type="button" class="btn-execute aiipvb-pay-soon" aria-disabled="true">Request Access</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
         </div>
 
@@ -168,7 +198,7 @@
                 <span class="price">$299</span>
                 <span class="capacity">Single Asset Deed</span>
                 <p>Formal prompt-origin verification and metadata hardening.</p>
-                <a href="#" class="btn-execute">Order</a>
+                <button type="button" class="btn-execute aiipvb-pay-soon" aria-disabled="true">Order</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
 
             <div class="product-card">
@@ -177,7 +207,7 @@
                 <span class="price">$1,949</span>
                 <span class="capacity">54%+ Human Delta Seal</span>
                 <p>Scientific proof of authorship for high-stakes copyright.</p>
-                <a href="#" class="btn-execute gold-btn">Execute</a>
+                <button type="button" class="btn-execute gold-btn aiipvb-pay-soon" aria-disabled="true">Execute</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
 
             <div class="product-card">
@@ -186,7 +216,7 @@
                 <span class="price">$3,499</span>
                 <span class="capacity">Federal Court Ready</span>
                 <p>Physical notarized ledgers and expert testimony standby.</p>
-                <a href="#" class="btn-execute" style="background:#000; color:#fff;">Access Apex</a>
+                <button type="button" class="btn-execute aiipvb-pay-soon" style="background:#000; color:#fff;" aria-disabled="true">Access Apex</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
         </div>
 
@@ -199,7 +229,7 @@
                 <span class="price">$349</span>
                 <span class="capacity">The Handshake Knot™</span>
                 <p>The official deed of assignment from creator to buyer.</p>
-                <a href="#" class="btn-execute">Transfer</a>
+                <button type="button" class="btn-execute aiipvb-pay-soon" aria-disabled="true">Transfer</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
 
             <div class="product-card">
@@ -208,7 +238,7 @@
                 <span class="price">$849</span>
                 <span class="capacity">Studio Handover</span>
                 <p>Full sovereignty transfer for corporate and commercial use.</p>
-                <a href="#" class="btn-execute" style="background:var(--bureau-blue); color:#fff;">Acquire</a>
+                <button type="button" class="btn-execute aiipvb-pay-soon" style="background:var(--bureau-blue); color:#fff;" aria-disabled="true">Acquire</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
 
             <div class="product-card">
@@ -217,7 +247,7 @@
                 <span class="price">$599</span>
                 <span class="capacity">DNA-Linked Heir Lock</span>
                 <p>Securing digital creative legacy for future heirs.</p>
-                <a href="#" class="btn-execute" style="color:#cd7f32; border-color:#cd7f32;">Secure</a>
+                <button type="button" class="btn-execute aiipvb-pay-soon" style="color:#cd7f32; border-color:#cd7f32;" aria-disabled="true">Secure</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
         </div>
 
@@ -230,7 +260,7 @@
                 <span class="price">$99<small>/mo</small></span>
                 <span class="capacity">Minor Opt-Out</span>
                 <p>Pre-emptive likeness protection for children (0-17).</p>
-                <a href="#" class="btn-execute">Anchor</a>
+                <button type="button" class="btn-execute aiipvb-pay-soon" aria-disabled="true">Anchor</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
 
             <div class="product-card">
@@ -239,7 +269,7 @@
                 <span class="price">$199<small>/order</small></span>
                 <span class="capacity">48HR Removal</span>
                 <p>Rapid takedown service for unauthorized digital replicas.</p>
-                <a href="#" class="btn-execute danger-btn">Order</a>
+                <button type="button" class="btn-execute danger-btn aiipvb-pay-soon" aria-disabled="true">Order</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
 
             <div class="product-card">
@@ -248,7 +278,7 @@
                 <span class="price">$1,499</span>
                 <span class="capacity">Post-Mortem Security</span>
                 <p>Biometric security preventing unauthorized resurrection.</p>
-                <a href="#" class="btn-execute gold-btn">Vault</a>
+                <button type="button" class="btn-execute gold-btn aiipvb-pay-soon" aria-disabled="true">Vault</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
 
             <div class="product-card">
@@ -257,7 +287,7 @@
                 <span class="price">$19<small>/mo</small></span>
                 <span class="capacity">Privacy Veil</span>
                 <p>Hide your public RealAIID registry from search queries.</p>
-                <a href="#" class="btn-execute">Activate</a>
+                <button type="button" class="btn-execute aiipvb-pay-soon" aria-disabled="true">Activate</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
         </div>
 
@@ -270,7 +300,7 @@
                 <span class="price">$199<small>/setup</small></span>
                 <span class="capacity">Clean Data Licensing</span>
                 <p>Monetize your verified assets for model training.</p>
-                <a href="#" class="btn-execute">List</a>
+                <button type="button" class="btn-execute aiipvb-pay-soon" aria-disabled="true">List</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
 
             <div class="product-card">
@@ -279,7 +309,7 @@
                 <span class="price">$2,499</span>
                 <span class="capacity">Power of Attorney</span>
                 <p>Legal authorization for the Bureau to sue on your behalf.</p>
-                <a href="#" class="btn-execute danger-btn">Activate</a>
+                <button type="button" class="btn-execute danger-btn aiipvb-pay-soon" aria-disabled="true">Activate</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
 
             <div class="product-card">
@@ -288,7 +318,7 @@
                 <span class="price">$10,000<small>/min</small></span>
                 <span class="capacity">Corporate Compliance</span>
                 <p>Mandatory certification for AI developers and studios.</p>
-                <a href="#" class="btn-execute" style="background:#000; color:#fff;">Audit</a>
+                <button type="button" class="btn-execute aiipvb-pay-soon" style="background:#000; color:#fff;" aria-disabled="true">Audit</button><span class="aiipvb-pay-note">Payment launch pending &mdash; secure checkout opens at the Bureau payment launch; no payment can be completed today. Enrollment intake is open: <a href="register.html">Architect Enrollment</a>.</span>
             </div>
         </div>
 
@@ -300,5 +330,50 @@
         </div>
     </footer>
 
+<!-- AIIPVB-MOBILE-V1 -->
+<script>
+(function(){
+  function build(){
+    var header=document.querySelector('header');
+    var nav=header?header.querySelector('nav'):null;
+    if(!nav)nav=document.querySelector('body nav');
+    if(!nav)return;
+    var host=header||nav.parentElement;
+    if(!host)return;
+    var seen={},links=[];
+    nav.querySelectorAll('a').forEach(function(a){
+      var t=(a.textContent||'').trim().replace(/\s+/g,' ');
+      var h=a.getAttribute('href')||'';
+      var k=h+'|'+t;
+      if(t&&!seen[k]){seen[k]=1;links.push({h:h,t:t});}
+    });
+    if(links.length<2)return;
+    var panel=document.createElement('div');
+    panel.className='aiipvb-mnav';panel.id='aiipvbMnav';
+    links.forEach(function(l){
+      var a=document.createElement('a');a.href=l.h;a.textContent=l.t;panel.appendChild(a);
+    });
+    var btn=document.createElement('button');
+    btn.type='button';btn.className='aiipvb-burger';
+    btn.setAttribute('aria-label','Open menu');btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='&#9776;';
+    btn.addEventListener('click',function(){
+      var open=panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.innerHTML=open?'&times;':'&#9776;';
+    });
+    host.appendChild(btn);
+    if(host.nextSibling)host.parentNode.insertBefore(panel,host.nextSibling);
+    else host.parentNode.appendChild(panel);
+    var cs=window.getComputedStyle(host);
+    if(cs.display.indexOf('flex')===-1){
+      if(cs.position==='static')host.style.position='relative';
+      btn.style.position='absolute';btn.style.top='10px';btn.style.right='12px';btn.style.marginLeft='0';
+    }
+    nav.classList.add('aiipvb-desktopnav');
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+})();
+</script>
 </body>
 </html>

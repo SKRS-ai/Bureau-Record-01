@@ -86,6 +86,36 @@
 
         footer { background: var(--off-white); padding: 40px 10%; border-top: 1px solid var(--border-std); text-align: center; font-size: 0.75rem; color: #888; }
     </style>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<!-- AIIPVB-MOBILE-V1 -->
+<style>
+.aiipvb-burger{display:none}
+.aiipvb-mnav{display:none}
+.aiipvb-pay-soon{font:inherit;opacity:.85;cursor:not-allowed}
+.aiipvb-pay-note{display:block;margin:16px auto 0;max-width:640px;text-align:center;font-family:'Montserrat',sans-serif;font-size:.7rem;font-weight:600;letter-spacing:1.5px;line-height:1.8;text-transform:uppercase;color:#b8860b}
+.aiipvb-pay-note a{color:inherit;text-decoration:underline}
+@media (max-width:900px){
+ body{overflow-x:hidden;overflow-x:clip}
+ img,svg,video,iframe{max-width:100%;height:auto}
+ table{display:block;max-width:100%;overflow-x:auto}
+ h1{font-size:clamp(1.65rem,7.2vw,2.5rem)!important;line-height:1.16!important;overflow-wrap:break-word}
+ h2{font-size:clamp(1.35rem,5.6vw,1.9rem)!important;line-height:1.22!important;overflow-wrap:break-word}
+ .telemetry-strip,.secure-header{flex-wrap:wrap;gap:6px 14px}
+ .tier-grid,.pricing-grid,.footer-grid{grid-template-columns:repeat(2,1fr)!important}
+ .content-grid,.form-grid,.status-grid,.asset-grid,.specs-grid,.spec-grid,.reason-grid,.pillar-grid,.grid-2{grid-template-columns:1fr!important}
+ div[style*="grid-template-columns"]{grid-template-columns:repeat(2,1fr)!important}
+ .aiipvb-desktopnav{display:none!important}
+ .aiipvb-burger{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;flex:0 0 auto;background:#001f3f;color:#fff;border:1px solid #b8860b;width:46px;height:42px;font-size:1.3rem;line-height:1;cursor:pointer;z-index:10002}
+ .aiipvb-mnav{display:none;flex-direction:column;background:#fff;border-bottom:4px solid #001f3f;box-shadow:0 18px 30px rgba(0,0,0,.18);position:relative;z-index:10001}
+ .aiipvb-mnav.open{display:flex}
+ .aiipvb-mnav a{display:block;padding:15px 22px;color:#1a1a1b;text-decoration:none;font-family:'Montserrat',sans-serif;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;border-top:1px solid #eee}
+ .aiipvb-mnav a:first-child{border-top:none}
+}
+@media (max-width:600px){
+ .tier-grid,.pricing-grid,.footer-grid{grid-template-columns:1fr!important}
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+</style>
 </head>
 <body>
 
@@ -158,5 +188,50 @@
     }
 </script>
 
+<!-- AIIPVB-MOBILE-V1 -->
+<script>
+(function(){
+  function build(){
+    var header=document.querySelector('header');
+    var nav=header?header.querySelector('nav'):null;
+    if(!nav)nav=document.querySelector('body nav');
+    if(!nav)return;
+    var host=header||nav.parentElement;
+    if(!host)return;
+    var seen={},links=[];
+    nav.querySelectorAll('a').forEach(function(a){
+      var t=(a.textContent||'').trim().replace(/\s+/g,' ');
+      var h=a.getAttribute('href')||'';
+      var k=h+'|'+t;
+      if(t&&!seen[k]){seen[k]=1;links.push({h:h,t:t});}
+    });
+    if(links.length<2)return;
+    var panel=document.createElement('div');
+    panel.className='aiipvb-mnav';panel.id='aiipvbMnav';
+    links.forEach(function(l){
+      var a=document.createElement('a');a.href=l.h;a.textContent=l.t;panel.appendChild(a);
+    });
+    var btn=document.createElement('button');
+    btn.type='button';btn.className='aiipvb-burger';
+    btn.setAttribute('aria-label','Open menu');btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='&#9776;';
+    btn.addEventListener('click',function(){
+      var open=panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.innerHTML=open?'&times;':'&#9776;';
+    });
+    host.appendChild(btn);
+    if(host.nextSibling)host.parentNode.insertBefore(panel,host.nextSibling);
+    else host.parentNode.appendChild(panel);
+    var cs=window.getComputedStyle(host);
+    if(cs.display.indexOf('flex')===-1){
+      if(cs.position==='static')host.style.position='relative';
+      btn.style.position='absolute';btn.style.top='10px';btn.style.right='12px';btn.style.marginLeft='0';
+    }
+    nav.classList.add('aiipvb-desktopnav');
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',build);else build();
+})();
+</script>
 </body>
 </html>
