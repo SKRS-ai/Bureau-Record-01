@@ -117,42 +117,23 @@
         <p>Securing Forensic Vault and<br>de-authorizing Architect credentials...</p>
         
         <div class="loader"></div>
-        <div class="status-text" id="status">Syncing with PHL-01 Root...</div>
+        <div class="status-text" id="status">Securing Session...</div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script>
-        // REPLACE WITH YOUR ACTUAL KEYS
-        const SUPABASE_URL = 'https://your-project-url.supabase.co';
-        const SUPABASE_KEY = 'your-anon-key';
-        const supabase = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
-
-        async function executeLogout() {
+        // Local session close. Member accounts open with the Bureau platform launch;
+        // until then, signing out clears the session markers held in this browser.
+        function executeLogout() {
             try {
-                // 1. End Supabase Session
-                const { error } = await supabase.auth.signOut();
-                
-                if (error) throw error;
-
-                document.getElementById('status').innerText = "VAULT SECURED. REDIRECTING...";
-
-                // 2. Clear local session markers if any
                 localStorage.clear();
                 sessionStorage.clear();
+            } catch (e) { /* storage unavailable — nothing held to clear */ }
 
-                // 3. Short delay for professional "institutional" feel
-                setTimeout(() => {
-                    window.location.href = "index.html";
-                }, 2500);
+            document.getElementById('status').innerText = "VAULT SECURED. REDIRECTING...";
 
-            } catch (err) {
-                console.error("Logout Error:", err.message);
-                document.getElementById('status').style.color = "#ff4d4d";
-                document.getElementById('status').innerText = "ENCRYPTION ERROR. RETRYING...";
-                
-                // Force redirect regardless of error after 4 seconds
-                setTimeout(() => { window.location.href = "index.html"; }, 4000);
-            }
+            setTimeout(() => {
+                window.location.href = "index.html";
+            }, 2500);
         }
 
         // Execute immediately on load

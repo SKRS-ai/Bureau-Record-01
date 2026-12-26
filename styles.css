@@ -1,0 +1,4 @@
+/* AI-IPVB shared stylesheet placeholder.
+   The enrollment terminal pages (purchase-t*-enrollment.html) carry their
+   complete styles inline, matching their sibling pages. This file exists so
+   the stylesheet reference on purchase-t2-enrollment.html resolves. */

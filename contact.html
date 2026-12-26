@@ -110,19 +110,21 @@
     <main class="intake-container">
         <h2 class="section-title">Official Inquiry Form</h2>
         
-        <form id="bureauIntake">
+        <form id="bureauIntake" action="https://formsubmit.co/infobus@solomonkinllc.com" method="POST">
+            <input type="hidden" name="_subject" value="AI-IPVB Official Inquiry — PHL-01 Root">
+            <input type="hidden" name="_template" value="table">
             <div class="form-grid">
                 <div>
                     <label>Legal First Name</label>
-                    <input type="text" id="fname" required placeholder="Mustafa">
+                    <input type="text" id="fname" name="first_name" required placeholder="Mustafa">
                 </div>
                 <div>
                     <label>Legal Last Name</label>
-                    <input type="text" id="lname" required placeholder="Brown">
+                    <input type="text" id="lname" name="last_name" required placeholder="Brown">
                 </div>
                 <div class="full-width">
                     <label>Authorized Contact Email</label>
-                    <input type="email" id="email" required placeholder="architect@domain.com">
+                    <input type="email" id="email" name="email" required placeholder="architect@domain.com">
                 </div>
             </div>
 
@@ -131,7 +133,7 @@
             <div class="form-grid">
                 <div class="full-width">
                     <label>Classification of Inquiry (Select One)</label>
-                    <select id="classification" required>
+                    <select id="classification" name="classification" required>
                         <option value="">-- Select Purpose of Contact --</option>
                         <option value="creator">Creator: Individual AI-IP Registration Query</option>
                         <option value="owner">Owner: Corporate Content / IP Asset Protection</option>
@@ -144,11 +146,11 @@
 
                 <div>
                     <label>Associated Business/Alias (Optional)</label>
-                    <input type="text" id="business" placeholder="Solomon Kin Records LLC">
+                    <input type="text" id="business" name="business" placeholder="Solomon Kin Records LLC">
                 </div>
                 <div>
                     <label>Preferred Contact Method</label>
-                    <select id="method">
+                    <select id="method" name="preferred_contact_method">
                         <option value="email">Secure Email</option>
                         <option value="phone">Direct Tele-Communication</option>
                         <option value="portal">Bureau Vault Message</option>
@@ -159,14 +161,14 @@
             <div class="form-grid">
                 <div class="full-width">
                     <label>Detailed Disclosure of Intent / Narrative of Asset</label>
-                    <textarea id="disclosure" rows="6" required placeholder="Please provide a comprehensive explanation of your inquiry or the specific AI asset requiring Bureau attention..."></textarea>
+                    <textarea id="disclosure" name="intent_disclosure" rows="6" required placeholder="Please provide a comprehensive explanation of your inquiry or the specific AI asset requiring Bureau attention..."></textarea>
                 </div>
             </div>
 
             <div class="form-grid">
                 <div class="full-width">
                     <label>Asset Hash / Project ID (If applicable)</label>
-                    <input type="text" id="hashid" placeholder="SK-PHL-XXXX-XXXX">
+                    <input type="text" id="hashid" name="asset_hash" placeholder="SK-PHL-XXXX-XXXX">
                 </div>
             </div>
 
@@ -181,40 +183,6 @@
     <footer style="text-align: center; padding: 50px 0; color: #888; font-size: 0.7rem; letter-spacing: 2px;">
         OFFICE OF THE LEAD ARCHITECT | AI-IPVB | © 2026 PHL-01 ROOT
     </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    <script>
-        // Supabase Logic for Form Submission
-        const SUPABASE_URL = 'https://your-project-url.supabase.co';
-        const SUPABASE_KEY = 'your-anon-key';
-        const supabase = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
-
-        document.getElementById('bureauIntake').addEventListener('submit', async (e) => {
-            e.preventDefault();
-            
-            const formData = {
-                first_name: document.getElementById('fname').value,
-                last_name: document.getElementById('lname').value,
-                email: document.getElementById('email').value,
-                classification: document.getElementById('classification').value,
-                business: document.getElementById('business').value,
-                intent_disclosure: document.getElementById('disclosure').value,
-                asset_hash: document.getElementById('hashid').value,
-                status: 'unread'
-            };
-
-            const { data, error } = await supabase
-                .from('inquiries')
-                .insert([formData]);
-
-            if (error) {
-                alert("TRANSMISSION ERROR: " + error.message);
-            } else {
-                alert("TRANSMISSION SUCCESSFUL: Your inquiry has been anchored at PHL-01.");
-                document.getElementById('bureauIntake').reset();
-            }
-        });
-    </script>
 <!-- AIIPVB-MOBILE-V1 -->
 <script>
 (function(){
