@@ -1,9 +1,9 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
 <script>
-  // Replace these with your actual Project URL and API Key from Supabase Settings
-  const SUPABASE_URL = 'https://your-project-url.supabase.co';
-  const SUPABASE_KEY = 'your-anon-key';
+  // Platform project config — the anon key lives in aiipvb-config.js (window.AIIPVB_CONFIG)
+  const SUPABASE_URL = 'https://vdppesvpnhoqxfjniplf.supabase.co'; // solomon-kin-platform (see aiipvb-config.js)
+  const SUPABASE_KEY = window.AIIPVB_CONFIG ? window.AIIPVB_CONFIG.SUPABASE_ANON_KEY : ''; // load aiipvb-config.js first
   const supabase = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
   // Example: Tracking a "Tier Click" for a potential order

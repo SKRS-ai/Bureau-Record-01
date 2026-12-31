@@ -18,6 +18,7 @@
     
     <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="aiipvb-config.js"></script>
     <style>
         :root {
             --bureau-blue: #001f3f;
@@ -136,12 +137,12 @@
 
     <footer>
         © 2026 USA KINsense 1.0vRoot | Private Institutional Access Only
-    <p>Part of the Solomon Kin network: <a href="https://www.solomonkinllc.com">solomonkinllc.com</a></p>
+    <p>Part of the Solomon Kin network: <a href="https://www.solomonkinllc.com">solomonkinllc.com</a> &middot; <a href="https://realaiid.com">realaiid.com</a> &middot; <a href="https://realaimachines.com">realaimachines.com</a> &middot; <a href="https://realaiterravc.com">realaiterravc.com</a> &middot; <a href="https://castaistars.com">castaistars.com</a></p>
 </footer>
 
     <script>
-        const SUPABASE_URL = 'https://uddnjukvtpypjrwlzoby.supabase.co'; 
-        const SUPABASE_KEY = 'PASTE_YOUR_LONG_EYJ_KEY_HERE'; 
+        const SUPABASE_URL = window.AIIPVB_CONFIG.SUPABASE_URL; 
+        const SUPABASE_KEY = window.AIIPVB_CONFIG.SUPABASE_ANON_KEY; 
         const _supabase = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
         async function checkAccess() {
