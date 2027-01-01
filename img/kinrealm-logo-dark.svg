@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 200" role="img" aria-label="KinRealm Pictures">
+  <title>KinRealm Pictures</title>
+  <defs>
+    <g id="kr-emblem">
+      <path d="M100 8 L172 30 V104 C172 148 140 176 100 192 C60 176 28 148 28 104 V30 Z"
+            fill="none" stroke="#755d16" stroke-width="3.5"/>
+      <path d="M100 19 L161 38 V103 C161 141 134 166 100 180 C66 166 39 141 39 103 V38 Z"
+            fill="none" stroke="#755d16" stroke-width="1" opacity="0.45"/>
+      <g stroke="#755d16" stroke-width="4" stroke-linecap="round">
+        <line x1="100" y1="38" x2="100" y2="56"/>
+        <line x1="66"  y1="48" x2="76"  y2="62"/>
+        <line x1="134" y1="48" x2="124" y2="62"/>
+        <line x1="44"  y1="72" x2="60"  y2="78"/>
+        <line x1="156" y1="72" x2="140" y2="78"/>
+      </g>
+      <path d="M76 92 A24 24 0 0 1 124 92" fill="none" stroke="#755d16" stroke-width="3.5"/>
+      <circle cx="100" cy="84" r="3.2" fill="#755d16"/>
+      <path d="M100 106 C84 94 64 90 46 94 V142 C64 138 84 142 100 154 C116 142 136 138 154 142 V94 C136 90 116 94 100 106 Z"
+            fill="none" stroke="#755d16" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M100 106 V154" stroke="#755d16" stroke-width="2.5"/>
+      <g stroke="#755d16" stroke-width="1.8" opacity="0.75" stroke-linecap="round">
+        <path d="M56 106 C68 103 80 105 90 110"/>
+        <path d="M56 118 C68 115 80 117 90 122"/>
+        <path d="M56 130 C68 127 80 129 90 134"/>
+        <path d="M110 110 C120 105 132 103 144 106"/>
+        <path d="M110 122 C120 117 132 115 144 118"/>
+        <path d="M110 134 C120 129 132 127 144 130"/>
+      </g>
+      <line x1="58" y1="166" x2="142" y2="166" stroke="#755d16" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <use href="#kr-emblem"/>
+  <!-- Wordmark -->
+  <text x="216" y="98" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="47"
+        font-weight="800" letter-spacing="7" fill="#161616">KIN<tspan fill="#755d16">REALM</tspan></text>
+  <line x1="220" y1="116" x2="636" y2="116" stroke="#755d16" stroke-width="1.5" opacity="0.8"/>
+  <text x="219" y="148" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24"
+        font-weight="400" letter-spacing="17" fill="#755d16">PICTURES</text>
+  <text x="220" y="176" font-family="'Courier Prime', Courier, monospace" font-size="12.5"
+        letter-spacing="3.5" fill="#454545">THE LEDGER OF VISIONS</text>
+</svg>
