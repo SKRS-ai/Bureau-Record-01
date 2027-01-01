@@ -147,10 +147,13 @@
                 email: email,
                 password: password,
                 options: {
-                    data: { 
+                    data: {
                         display_name: fullName,
-                        newsletter: newsSub
-                    }
+                        newsletter: newsSub,
+                        app_domain: window.AIIPVB_CONFIG.APP_DOMAIN,
+                        account_kind: 'aiipvb_member'
+                    },
+                    emailRedirectTo: 'https://aiipvb.com/login.html'
                 }
             });
 
