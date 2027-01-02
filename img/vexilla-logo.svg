@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Vexilla AITS standard mark">
+  <defs>
+    <linearGradient id="vxg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3c98c"/>
+      <stop offset="0.55" stop-color="#c5a059"/>
+      <stop offset="1" stop-color="#9a7a38"/>
+    </linearGradient>
+  </defs>
+  <!-- finial -->
+  <circle cx="32" cy="5" r="3" fill="url(#vxg)"/>
+  <!-- pole -->
+  <rect x="30.4" y="8" width="3.2" height="50" fill="url(#vxg)"/>
+  <!-- crossbar -->
+  <rect x="14" y="12" width="36" height="3.2" fill="url(#vxg)"/>
+  <!-- hanging banner with V notch -->
+  <path d="M17 15.2 h30 v26 l-7.5 -6.5 -7.5 7.5 -7.5 -7.5 -7.5 6.5 z" fill="none" stroke="url(#vxg)" stroke-width="3"/>
+  <!-- inner V -->
+  <path d="M24 22 l8 13 l8 -13" fill="none" stroke="url(#vxg)" stroke-width="3" stroke-linecap="square"/>
+  <!-- base -->
+  <rect x="22" y="58" width="20" height="3" fill="url(#vxg)"/>
+</svg>

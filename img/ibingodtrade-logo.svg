@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ibingod Trade logo">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0b1526"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="#1e3a5f" stroke-width="2"/>
+  <rect x="14" y="30" width="7" height="16" rx="1.5" fill="#ea3943"/>
+  <rect x="14" y="26" width="7" height="4" rx="1.5" fill="#ea3943"/>
+  <rect x="14" y="46" width="7" height="4" rx="1.5" fill="#ea3943"/>
+  <rect x="28" y="22" width="7" height="20" rx="1.5" fill="#16c784"/>
+  <rect x="28" y="18" width="7" height="4" rx="1.5" fill="#16c784"/>
+  <rect x="28" y="42" width="7" height="5" rx="1.5" fill="#16c784"/>
+  <rect x="42" y="12" width="7" height="24" rx="1.5" fill="#16c784"/>
+  <rect x="42" y="8" width="7" height="4" rx="1.5" fill="#16c784"/>
+  <rect x="42" y="36" width="7" height="6" rx="1.5" fill="#16c784"/>
+  <path d="M12 40 L26 30 L38 22 L53 10" fill="none" stroke="#f5b301" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M45 9 L54 8 L53.4 17" fill="none" stroke="#f5b301" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
